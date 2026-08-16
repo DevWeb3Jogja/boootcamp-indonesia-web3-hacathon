@@ -113,6 +113,13 @@ indexer/ ──► SQLite (papan-sayembara.db) ◄──────────
 **`watchEvent`** = "tolong kabari kalau ada event X yang baru masuk".  
 Keduanya pake HTTP RPC (public node) = gratis, tanpa WebSocket.
 
+## Kenapa indexer-nya masih jalan padahal ada Ponder?
+
+Sejak Sesi 7 frontend membaca papan dari **Ponder**, tapi indexer di backend ini tetap
+dinyalakan karena **`bun oracle` mengambil antrean dari SQLite-nya** (`getPending()`).
+Jadi keduanya mengindeks chain yang sama untuk keperluan berbeda: Ponder melayani UI,
+SQLite melayani juri AI.
+
 ## Konfigurasi environment
 
 Salin `.env.example` jadi `.env`:

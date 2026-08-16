@@ -20,7 +20,9 @@
     "noUnusedParameters": true,
     "noFallthroughCasesInSwitch": true,
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": ["./src/*"],
+      "wagmi/connectors": ["./src/shims/wagmi-connectors.ts"],
+      "wagmi-connectors-asli": ["./node_modules/wagmi/dist/types/exports/connectors.d.ts"]
     }
   },
   "include": ["src"]
