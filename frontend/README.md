@@ -32,7 +32,7 @@ cd ../backend  && bun install && bun dev   # API + juri AI :3000
 
 1. MetaMask atau Binance Web3 Wallet di **BSC Testnet** (ditambahkan otomatis RainbowKit)
 2. **tBNB** → https://www.bnbchain.org/en/testnet-faucet
-3. **RWD** → https://faucet-rwd-web3jogja.netlify.app
+3. **RWD** → https://faucet-rwd-papan-sayembara.netlify.app
 4. **WalletConnect projectId** (gratis) → https://cloud.reown.com
 
 ## Catatan versi
