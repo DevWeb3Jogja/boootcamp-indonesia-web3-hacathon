@@ -5,8 +5,8 @@ import { parseAbi } from "viem";
 export const EXPLORER = "https://testnet.bscscan.com";
 
 export const CONTRACTS = {
-  rewardToken: "0xe02314d2662427ce4e8497160e323fd279d3c263",
-  bountyFactory: "0xaec3e0ff766d953b69c714c149af1d5b8b19f0c4",
+  rewardToken: "0xadefe39b43673641e94ce99613c54266af2490e6",
+  bountyFactory: "0xdbc26ef2765912bf0b77e4a4ce0395e91089c698",
 } as const;
 
 export const bountyFactoryAbi = parseAbi([
