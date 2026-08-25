@@ -5,7 +5,14 @@
 import { gql, GraphQLClient } from "graphql-request";
 import type { Address } from "viem";
 
-const client = new GraphQLClient(import.meta.env.VITE_PONDER_URL ?? "http://localhost:42069/graphql");
+// GraphQLClient menolak URL relatif, padahal "/graphql" praktis saat di-deploy
+// satu domain. new URL(..., origin) menerima dua-duanya: relatif maupun absolut.
+const ENDPOINT = new URL(
+  import.meta.env.VITE_PONDER_URL ?? "http://localhost:42069/graphql",
+  window.location.origin,
+).toString();
+
+const client = new GraphQLClient(ENDPOINT);
 
 export type Bounty = {
   id: Address; // alamat escrow
